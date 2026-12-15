@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Визитка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <nav class="menu">
+        <a href="#about">О себе</a>
+        <a href="#skills">Навыки</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="top container" id="home">
+      <div class="lead">
+        <h1>Привет, я <span>Кристина</span> - учусь делать сайты и приложения</h1>
+        <p class="subtitle">
+          Разрабатываю десктопные приложения на C# и веб-интерфейсы на React,
+          связываю их с базами данных и API. Постепенно превращаю учебные
+          задания в проекты для портфолио.
+        </p>
+        <a class="btn" href="#contacts">Связаться со мной</a>
+      </div>
+
+      <img class="avatar" src="photo.jpg">
+    </section>
+
+    <section class="block container" id="about">
+      <div class="title">
+        <p class="tag">Немного обо мне</p>
+        <h2>Учусь, пробую, улучшаю</h2>
+      </div>
+
+      <div class="about">
+        <p>
+          Мне нравится разбираться в том, как устроены сайты и
+          цифровые продукты. Работаю с C# - делаю десктопные приложения на WPF
+          и WinForms, умею собирать полноценные системы, где база данных связана
+          с кодом. В вебе верстаю на HTML и CSS и пишу интерфейсы на React с
+          обращением к API.
+        </p>
+      </div>
+    </section>
+
+    <section class="block container" id="skills">
+      <div class="title">
+        <h2>Что я умею</h2>
+      </div>
+
+      <ul class="skills">
+        <li class="skill">
+          <h3>C# и .NET</h3>
+          <p>Десктопные приложения на WPF и WinForms</p>
+        </li>
+        <li class="skill">
+          <h3>Базы данных</h3>
+          <p>PostgreSQL, MySQL, Microsoft SQL Server</p>
+        </li>
+        <li class="skill">
+          <h3>HTML и CSS</h3>
+          <p>Вёрстка, адаптивность, доступность.</p>
+        </li>
+        <li class="skill">
+          <h3>React</h3>
+          <p>Компонентный подход, состояние и сборка SPA.</p>
+        </li>
+        <li class="skill">
+          <h3>API</h3>
+          <p>Интеграция интерфейса с бэкендом через REST.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block container" id="contacts">
+      <div class="contacts-box">
+        <div>
+          <h2>Давайте знакомиться</h2>
+        </div>
+
+        <ul class="links">
+          <li>
+            <span class="label">Почта</span>
+            <p>kr1sfro@yandex.ru</p>
+          </li>
+          <li>
+            <span class="label">GitHub</span>
+            <a href="https://github.com/">Профиль на GitHub</a>
+          </li>
+          <li>
+            <span class="label">Telegram</span>
+            <a href="https://t.me/krispyLA">Написать в Telegram</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <p>2026</p>
+      <a href="#home">Вверх</a>
+    </div>
+  </footer>
+</body>
+</html>
